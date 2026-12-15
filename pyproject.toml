@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docfill"
+version = "0.1.0"
+description = "Fill {{placeholder}} document templates from JSON or CSV data, including batch mode."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Rahul Tehlani" }]
+keywords = ["templates", "documents", "automation", "cli"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Text Processing",
+]
+
+[project.scripts]
+docfill = "docfill.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
